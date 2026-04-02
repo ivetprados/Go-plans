@@ -1,2 +1,2 @@
-# Go-plans
+# Go-Plan
 viajes y planes
